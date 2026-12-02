@@ -555,7 +555,16 @@
   "amo_score": 40,
   "token": "WS35g25!급강",
   "provisional": false,
-  "actual": null
+  "actual": {
+   "cancel": 3,
+   "precancel": 4,
+   "flights": 204,
+   "ppf": 178.7,
+   "stranded": 536,
+   "stranded_incl_precancel": 1251,
+   "crisis": 0,
+   "snapshot": "202612021710"
+  }
  },
  {
   "target": "2026-12-02",
@@ -566,6 +575,18 @@
   "tier": 1,
   "amo_score": 0,
   "token": ".",
+  "provisional": false,
+  "actual": null
+ },
+ {
+  "target": "2026-12-03",
+  "issued_kst": "2026-12-02 17:35",
+  "model_p": 0.0020214953318969057,
+  "basis": "combo",
+  "combo": 0.6877523553162854,
+  "tier": 1,
+  "amo_score": 30,
+  "token": "WS25g25",
   "provisional": false,
   "actual": null
  }
