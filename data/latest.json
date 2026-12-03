@@ -1,185 +1,185 @@
 {
- "target": "2026-12-03",
- "issued_kst": "2026-12-02 17:35",
- "model_p": 0.0020214953318969057,
+ "target": "2026-12-04",
+ "issued_kst": "2026-12-03 17:35",
+ "model_p": 0.000030268550727654746,
  "basis": "combo",
- "combo": 0.6877523553162854,
+ "combo": 0.23048452220726784,
  "tier": 1,
- "amo_score": 30,
- "token": "WS25g25",
+ "amo_score": 0,
+ "token": ".",
  "provisional": false,
  "actual": null,
  "model_sha": "53887ccced3d62b7",
  "bulletin": {
-  "issue_date": "2026-12-02",
-  "token": "WS25g25",
-  "head": "내일 새벽~오전 가끔 비, 강풍, 급변풍 유의",
-  "risk": "○ (강풍, 급변풍) 내일은 새벽부터 아침 사이에 남서풍이 평균풍속 15kt 안팎, 최대순간풍속 25kt 안팎으로 약간 강하게 불때가 있겠고, 풍향 변화 및 풍속 차이에 의한 급변풍이 발생할 때가 있겠습니다."
+  "issue_date": "2026-12-03",
+  "token": ".",
+  "head": "- 오늘 저녁부터 차차 맑아짐 -",
+  "risk": "○ 없음"
  },
  "forecast": {
-  "wsd_max_kt": 14.5788,
-  "xwind_max_kt": 12.177786537738449,
-  "dir_at_max_deg": 289,
+  "wsd_max_kt": 5.442752,
+  "xwind_max_kt": 5.15981461472144,
+  "dir_at_max_deg": 6,
   "hrs_xwind_ge20kt": 0,
   "hrs_xwind_ge14kt": 0,
   "hrs_snow": 0,
-  "hrs_rain": 5,
-  "issue": "2026-12-02 17:00"
+  "hrs_rain": 0,
+  "issue": "2026-12-03 17:00"
  },
  "observed_d1": {
-  "wind_max_kt": 10,
-  "xwind_max_kt": 6.511130325986591,
+  "wind_max_kt": 13,
+  "xwind_max_kt": 12.331084278850184,
   "gust_max_kt": null,
-  "vis_min_m": 10000,
+  "vis_min_m": 8000,
   "hrs_snow": 0
  },
  "hourly": [
   {
    "h": 6,
-   "wind_kt": 14.6,
-   "xwind_kt": 11.3,
-   "dir": 289,
-   "pty": 1,
-   "rain": 1
+   "wind_kt": 3.1,
+   "xwind_kt": 1.6,
+   "dir": 90,
+   "pty": 0,
+   "rain": 0
   },
   {
    "h": 7,
-   "wind_kt": 9.9,
-   "xwind_kt": 6.4,
-   "dir": 279,
-   "pty": 1,
-   "rain": 1
+   "wind_kt": 2.9,
+   "xwind_kt": 2,
+   "dir": 101,
+   "pty": 0,
+   "rain": 0
   },
   {
    "h": 8,
-   "wind_kt": 10.3,
-   "xwind_kt": 4.6,
-   "dir": 265,
-   "pty": 1,
-   "rain": 1
+   "wind_kt": 2.9,
+   "xwind_kt": 2.8,
+   "dir": 135,
+   "pty": 0,
+   "rain": 0
   },
   {
    "h": 9,
-   "wind_kt": 11.9,
-   "xwind_kt": 7.9,
-   "dir": 280,
-   "pty": 1,
-   "rain": 1
+   "wind_kt": 1.6,
+   "xwind_kt": 1.5,
+   "dir": 159,
+   "pty": 0,
+   "rain": 0
   },
   {
    "h": 10,
-   "wind_kt": 12.2,
-   "xwind_kt": 10.1,
-   "dir": 294,
-   "pty": 1,
-   "rain": 1
+   "wind_kt": 1.6,
+   "xwind_kt": 0.6,
+   "dir": 263,
+   "pty": 0,
+   "rain": 0
   },
   {
    "h": 11,
-   "wind_kt": 11.7,
-   "xwind_kt": 10.5,
-   "dir": 303,
+   "wind_kt": 3.1,
+   "xwind_kt": 2.9,
+   "dir": 308,
    "pty": 0,
    "rain": 0
   },
   {
    "h": 12,
-   "wind_kt": 10.7,
-   "xwind_kt": 9.4,
-   "dir": 300,
+   "wind_kt": 5.2,
+   "xwind_kt": 5,
+   "dir": 311,
    "pty": 0,
    "rain": 0
   },
   {
    "h": 13,
-   "wind_kt": 12.6,
-   "xwind_kt": 12.2,
-   "dir": 313,
+   "wind_kt": 5.2,
+   "xwind_kt": 5.2,
+   "dir": 339,
    "pty": 0,
    "rain": 0
   },
   {
    "h": 14,
-   "wind_kt": 8.9,
-   "xwind_kt": 8.8,
-   "dir": 318,
-   "pty": 0,
-   "rain": 0
-  },
-  {
-   "h": 15,
-   "wind_kt": 8.9,
-   "xwind_kt": 8.8,
-   "dir": 320,
-   "pty": 0,
-   "rain": 0
-  },
-  {
-   "h": 16,
-   "wind_kt": 7.8,
-   "xwind_kt": 7.8,
-   "dir": 325,
-   "pty": 0,
-   "rain": 0
-  },
-  {
-   "h": 17,
-   "wind_kt": 7.2,
-   "xwind_kt": 7.2,
-   "dir": 331,
-   "pty": 0,
-   "rain": 0
-  },
-  {
-   "h": 18,
-   "wind_kt": 7.6,
-   "xwind_kt": 7.5,
-   "dir": 336,
-   "pty": 0,
-   "rain": 0
-  },
-  {
-   "h": 19,
-   "wind_kt": 6.2,
-   "xwind_kt": 6.1,
-   "dir": 340,
-   "pty": 0,
-   "rain": 0
-  },
-  {
-   "h": 20,
-   "wind_kt": 6.4,
-   "xwind_kt": 6,
-   "dir": 350,
-   "pty": 0,
-   "rain": 0
-  },
-  {
-   "h": 21,
-   "wind_kt": 6,
-   "xwind_kt": 5.1,
-   "dir": 0,
-   "pty": 0,
-   "rain": 0
-  },
-  {
-   "h": 22,
-   "wind_kt": 6,
-   "xwind_kt": 4.8,
+   "wind_kt": 5.4,
+   "xwind_kt": 4.3,
    "dir": 6,
    "pty": 0,
    "rain": 0
   },
   {
+   "h": 15,
+   "wind_kt": 5.1,
+   "xwind_kt": 3.6,
+   "dir": 13,
+   "pty": 0,
+   "rain": 0
+  },
+  {
+   "h": 16,
+   "wind_kt": 4.9,
+   "xwind_kt": 3.5,
+   "dir": 13,
+   "pty": 0,
+   "rain": 0
+  },
+  {
+   "h": 17,
+   "wind_kt": 4.3,
+   "xwind_kt": 2.6,
+   "dir": 21,
+   "pty": 0,
+   "rain": 0
+  },
+  {
+   "h": 18,
+   "wind_kt": 3.5,
+   "xwind_kt": 2.9,
+   "dir": 3,
+   "pty": 0,
+   "rain": 0
+  },
+  {
+   "h": 19,
+   "wind_kt": 2.1,
+   "xwind_kt": 2,
+   "dir": 345,
+   "pty": 0,
+   "rain": 0
+  },
+  {
+   "h": 20,
+   "wind_kt": 2.5,
+   "xwind_kt": 1.5,
+   "dir": 274,
+   "pty": 0,
+   "rain": 0
+  },
+  {
+   "h": 21,
+   "wind_kt": 3.7,
+   "xwind_kt": 0.5,
+   "dir": 246,
+   "pty": 0,
+   "rain": 0
+  },
+  {
+   "h": 22,
+   "wind_kt": 4.1,
+   "xwind_kt": 1.9,
+   "dir": 211,
+   "pty": 0,
+   "rain": 0
+  },
+  {
    "h": 23,
-   "wind_kt": 6.2,
-   "xwind_kt": 4,
-   "dir": 18,
+   "wind_kt": 2.3,
+   "xwind_kt": 0.3,
+   "dir": 231,
    "pty": 0,
    "rain": 0
   }
  ],
- "generated_kst": "2026-12-02 17:45",
+ "generated_kst": "2026-12-03 17:45",
  "warnings": {
   "pre_W": 0,
   "pre_T": 0,
@@ -187,8 +187,8 @@
   "pre_R": 0
  },
  "flights": {
-  "plan": 201,
+  "plan": 204,
   "plan_source": "D-7 운항편수",
-  "d2_cancel": 3
+  "d2_cancel": 0
  }
 }
