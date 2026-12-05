@@ -618,7 +618,16 @@
   "amo_score": 0,
   "token": ".",
   "provisional": false,
-  "actual": null
+  "actual": {
+   "cancel": 2,
+   "precancel": 0,
+   "flights": 211,
+   "ppf": 178.7,
+   "stranded": 357,
+   "stranded_incl_precancel": 357,
+   "crisis": 0,
+   "snapshot": "202612051710"
+  }
  },
  {
   "target": "2026-12-05",
@@ -629,6 +638,18 @@
   "tier": 3,
   "amo_score": 53,
   "token": "WSVR48g35",
+  "provisional": false,
+  "actual": null
+ },
+ {
+  "target": "2026-12-06",
+  "issued_kst": "2026-12-05 17:35",
+  "model_p": 0.005946660277625933,
+  "basis": "combo",
+  "combo": 0.8802153432032301,
+  "tier": 2,
+  "amo_score": 50,
+  "token": "WSV45g35!급강",
   "provisional": false,
   "actual": null
  }
