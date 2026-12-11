@@ -744,7 +744,16 @@
   "amo_score": 0,
   "token": "VR",
   "provisional": false,
-  "actual": null
+  "actual": {
+   "cancel": 0,
+   "precancel": 0,
+   "flights": 203,
+   "ppf": 178.7,
+   "stranded": 0,
+   "stranded_incl_precancel": 0,
+   "crisis": 0,
+   "snapshot": "202612111710"
+  }
  },
  {
   "target": "2026-12-11",
@@ -752,6 +761,18 @@
   "model_p": 0.00046267547947287027,
   "basis": "combo",
   "combo": 0.4249663526244953,
+  "tier": 1,
+  "amo_score": 0,
+  "token": ".",
+  "provisional": false,
+  "actual": null
+ },
+ {
+  "target": "2026-12-12",
+  "issued_kst": "2026-12-11 17:35",
+  "model_p": 0.00013748499766139718,
+  "basis": "combo",
+  "combo": 0.31292059219380886,
   "tier": 1,
   "amo_score": 0,
   "token": ".",
