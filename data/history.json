@@ -765,7 +765,16 @@
   "amo_score": 0,
   "token": ".",
   "provisional": false,
-  "actual": null
+  "actual": {
+   "cancel": 0,
+   "precancel": 4,
+   "flights": 210,
+   "ppf": 178.7,
+   "stranded": 0,
+   "stranded_incl_precancel": 715,
+   "crisis": 0,
+   "snapshot": "202612121710"
+  }
  },
  {
   "target": "2026-12-12",
@@ -776,6 +785,18 @@
   "tier": 1,
   "amo_score": 0,
   "token": ".",
+  "provisional": false,
+  "actual": null
+ },
+ {
+  "target": "2026-12-13",
+  "issued_kst": "2026-12-12 17:35",
+  "model_p": 0.0004322014190724331,
+  "basis": "combo",
+  "combo": 0.556864064602961,
+  "tier": 1,
+  "amo_score": 30,
+  "token": "WV25g25",
   "provisional": false,
   "actual": null
  }
