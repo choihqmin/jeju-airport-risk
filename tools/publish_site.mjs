@@ -68,6 +68,16 @@ const history = Object.values(byTarget).sort((a, b) => a.target.localeCompare(b.
   const actual = old && old.actual ? old.actual : actualOf(r.target);
   return { target: r.target, issued_kst: r.run_kst, model_p: p, ...t, provisional: t.basis !== 'combo', actual };
 });
+// v2 병행(그림자) 기록: 공식 단계는 v1. v2는 같은 입력의 확률과, v1과 같은 발표문 점수로 만든 결합 점수·단계를 따로 기록만 한다(2026-12-16 대상부터)
+const M2f = J('models/live_model_v2.json'); const M2 = existsSync(M2f) ? JSON.parse(readFileSync(M2f, 'utf8')) : null;
+if (M2) {
+  const by2 = {}; for (const r of csv(J('data/live_predictions_v2.csv')).filter(r => r.recorded_before_target === '1')) {
+    const c = by2[r.target], ok = r.p_caution !== '', cOk = !!c && c.p_caution !== '';
+    if (!c || (ok && !cOk) || (ok === cOk && c.run_kst > r.run_kst)) by2[r.target] = r; }
+  for (const h of history) { const r = by2[h.target]; if (!r) continue; const p2 = r.p_caution === '' ? null : +r.p_caution;
+    const c2 = p2 != null && h.amo_score != null ? (pct(M2.combo_ref_p, p2) + pct(M2.combo_ref_amo, h.amo_score)) / 2 : null;
+    h.v2 = { model_sha: M2.sha256, issued_kst: r.run_kst, model_p: p2, combo: c2, tier: c2 == null ? null : c2 >= M2.alert_threshold ? 3 : c2 >= M2.tier2_combo ? 2 : 1 }; }
+}
 const last = history[history.length - 1];
 let latest = null;
 if (last) {
