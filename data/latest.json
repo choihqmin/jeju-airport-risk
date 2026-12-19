@@ -1,18 +1,15 @@
 {
- "target": "2026-12-19",
- "issued_kst": "2026-12-18 17:35",
- "model_p": 0.00032593969859024964,
- "basis": "model",
- "combo": null,
- "tier": 1,
- "amo_score": null,
- "token": null,
+ "target": "2026-12-20",
+ "issued_kst": "2026-12-19 17:35",
+ "model_p": null,
+ "basis": "none",
+ "tier": null,
  "provisional": true,
  "actual": null,
  "v2": {
   "model_sha": "977cc6c6b3477525",
-  "issued_kst": "2026-12-18 17:35",
-  "model_p": 0.0001332650039719429,
+  "issued_kst": "2026-12-19 17:35",
+  "model_p": null,
   "combo": null,
   "tier": null
  },
@@ -20,176 +17,171 @@
  "bulletin": null,
  "forecast": {
   "wsd_max_kt": 13.801264,
-  "xwind_max_kt": 11.143081682631028,
-  "dir_at_max_deg": 9,
+  "xwind_max_kt": 13.418698703251504,
+  "dir_at_max_deg": 6,
   "hrs_xwind_ge20kt": 0,
   "hrs_xwind_ge14kt": 0,
   "hrs_snow": 0,
-  "hrs_rain": 2,
-  "issue": "2026-12-18 17:00"
+  "hrs_rain": 1,
+  "issue": "2026-12-19 17:00"
  },
  "observed_d1": {
-  "wind_max_kt": 5,
-  "xwind_max_kt": 3.74246471124688,
+  "wind_max_kt": 7,
+  "xwind_max_kt": 6.511130325986589,
   "gust_max_kt": null,
-  "vis_min_m": 8000,
-  "hrs_snow": null
+  "vis_min_m": 10000,
+  "hrs_snow": 0
  },
  "hourly": [
   {
    "h": 6,
-   "wind_kt": 11.5,
-   "xwind_kt": 8.5,
-   "dir": 11,
-   "pty": 0,
-   "rain": 0
+   "wind_kt": 12.8,
+   "xwind_kt": 9.7,
+   "dir": 9,
+   "pty": 1,
+   "rain": 1
   },
   {
    "h": 7,
-   "wind_kt": 11.1,
-   "xwind_kt": 7.6,
-   "dir": 15,
+   "wind_kt": 13.2,
+   "xwind_kt": 10.3,
+   "dir": 7,
    "pty": 0,
    "rain": 0
   },
   {
    "h": 8,
-   "wind_kt": 11.1,
-   "xwind_kt": 7.6,
-   "dir": 15,
+   "wind_kt": 13.8,
+   "xwind_kt": 10.9,
+   "dir": 6,
    "pty": 0,
    "rain": 0
   },
   {
    "h": 9,
-   "wind_kt": 11.5,
-   "xwind_kt": 8.2,
-   "dir": 13,
+   "wind_kt": 13.2,
+   "xwind_kt": 10.3,
+   "dir": 7,
    "pty": 0,
    "rain": 0
   },
   {
    "h": 10,
-   "wind_kt": 11.7,
-   "xwind_kt": 8.9,
-   "dir": 9,
+   "wind_kt": 13.8,
+   "xwind_kt": 11.9,
+   "dir": 359,
    "pty": 0,
    "rain": 0
   },
   {
    "h": 11,
-   "wind_kt": 10.9,
-   "xwind_kt": 8.4,
-   "dir": 8,
+   "wind_kt": 13.6,
+   "xwind_kt": 12.1,
+   "dir": 356,
    "pty": 0,
    "rain": 0
   },
   {
    "h": 12,
-   "wind_kt": 10.9,
-   "xwind_kt": 9.2,
-   "dir": 1,
+   "wind_kt": 13.2,
+   "xwind_kt": 12,
+   "dir": 353,
    "pty": 0,
    "rain": 0
   },
   {
    "h": 13,
-   "wind_kt": 11.3,
-   "xwind_kt": 10.5,
-   "dir": 350,
+   "wind_kt": 13,
+   "xwind_kt": 12.2,
+   "dir": 349,
    "pty": 0,
    "rain": 0
   },
   {
    "h": 14,
-   "wind_kt": 11.9,
-   "xwind_kt": 10.7,
-   "dir": 354,
+   "wind_kt": 12.8,
+   "xwind_kt": 12.5,
+   "dir": 342,
    "pty": 0,
    "rain": 0
   },
   {
    "h": 15,
-   "wind_kt": 11.9,
-   "xwind_kt": 10.7,
-   "dir": 354,
+   "wind_kt": 13,
+   "xwind_kt": 12.8,
+   "dir": 340,
    "pty": 0,
    "rain": 0
   },
   {
    "h": 16,
-   "wind_kt": 12.2,
-   "xwind_kt": 11,
-   "dir": 355,
+   "wind_kt": 13.6,
+   "xwind_kt": 13.4,
+   "dir": 338,
    "pty": 0,
    "rain": 0
   },
   {
    "h": 17,
-   "wind_kt": 12.8,
-   "xwind_kt": 10.4,
-   "dir": 4,
+   "wind_kt": 13.6,
+   "xwind_kt": 13.4,
+   "dir": 338,
    "pty": 0,
    "rain": 0
   },
   {
    "h": 18,
    "wind_kt": 13.8,
-   "xwind_kt": 10.5,
-   "dir": 9,
+   "xwind_kt": 13.4,
+   "dir": 343,
    "pty": 0,
    "rain": 0
   },
   {
    "h": 19,
    "wind_kt": 13.2,
-   "xwind_kt": 11.1,
-   "dir": 1,
+   "xwind_kt": 12.7,
+   "dir": 345,
    "pty": 0,
    "rain": 0
   },
   {
    "h": 20,
-   "wind_kt": 12.6,
-   "xwind_kt": 8.8,
-   "dir": 14,
+   "wind_kt": 13.2,
+   "xwind_kt": 12.8,
+   "dir": 343,
    "pty": 0,
    "rain": 0
   },
   {
    "h": 21,
-   "wind_kt": 12.8,
-   "xwind_kt": 8.3,
-   "dir": 18,
+   "wind_kt": 13.2,
+   "xwind_kt": 12.8,
+   "dir": 343,
    "pty": 0,
    "rain": 0
   },
   {
    "h": 22,
-   "wind_kt": 13,
-   "xwind_kt": 8.1,
-   "dir": 20,
-   "pty": 1,
-   "rain": 1
+   "wind_kt": 13.2,
+   "xwind_kt": 12.9,
+   "dir": 342,
+   "pty": 0,
+   "rain": 0
   },
   {
    "h": 23,
-   "wind_kt": 13.6,
-   "xwind_kt": 9.4,
-   "dir": 15,
-   "pty": 1,
-   "rain": 1
+   "wind_kt": 13.2,
+   "xwind_kt": 12.9,
+   "dir": 341,
+   "pty": 0,
+   "rain": 0
   }
  ],
- "generated_kst": "2026-12-18 17:45",
- "warnings": {
-  "pre_W": 0,
-  "pre_T": 0,
-  "pre_S": 0,
-  "pre_R": 0
- },
+ "generated_kst": "2026-12-19 17:45",
+ "warnings": {},
  "flights": {
-  "plan": 206,
+  "plan": 205,
   "plan_source": "D-7 운항편수",
   "d2_cancel": 0
  }
