@@ -1,20 +1,28 @@
 {
  "target": "2026-12-20",
- "issued_kst": "2026-12-19 17:35",
- "model_p": null,
- "basis": "none",
- "tier": null,
- "provisional": true,
+ "issued_kst": "2026-12-19 18:05",
+ "model_p": 0.0005271039638118799,
+ "basis": "combo",
+ "combo": 0.4360699865410498,
+ "tier": 1,
+ "amo_score": 0,
+ "token": ".",
+ "provisional": false,
  "actual": null,
  "v2": {
   "model_sha": "977cc6c6b3477525",
-  "issued_kst": "2026-12-19 17:35",
-  "model_p": null,
-  "combo": null,
-  "tier": null
+  "issued_kst": "2026-12-19 18:05",
+  "model_p": 0.0003139292532997028,
+  "combo": 0.3183041722745626,
+  "tier": 1
  },
  "model_sha": "53887ccced3d62b7",
- "bulletin": null,
+ "bulletin": {
+  "issue_date": "2026-12-19",
+  "token": ".",
+  "head": "내일 새벽 한때 비",
+  "risk": "○ 없음"
+ },
  "forecast": {
   "wsd_max_kt": 13.801264,
   "xwind_max_kt": 13.418698703251504,
@@ -178,8 +186,13 @@
    "rain": 0
   }
  ],
- "generated_kst": "2026-12-19 17:45",
- "warnings": {},
+ "generated_kst": "2026-12-19 18:05",
+ "warnings": {
+  "pre_W": 0,
+  "pre_T": 0,
+  "pre_S": 0,
+  "pre_R": 0
+ },
  "flights": {
   "plan": 205,
   "plan_source": "D-7 운항편수",
