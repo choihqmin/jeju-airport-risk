@@ -1091,7 +1091,16 @@
   "amo_score": 30,
   "token": "WS25g25!급",
   "provisional": false,
-  "actual": null,
+  "actual": {
+   "cancel": 5,
+   "precancel": 0,
+   "flights": 216,
+   "ppf": 178.7,
+   "stranded": 894,
+   "stranded_incl_precancel": 894,
+   "crisis": 0,
+   "snapshot": "202612251710"
+  },
   "v2": {
    "model_sha": "977cc6c6b3477525",
    "issued_kst": "2026-12-23 17:35",
@@ -1116,6 +1125,25 @@
    "issued_kst": "2026-12-24 17:35",
    "model_p": 0.021417333064769572,
    "combo": 0.9488559892328399,
+   "tier": 3
+  }
+ },
+ {
+  "target": "2026-12-26",
+  "issued_kst": "2026-12-25 17:35",
+  "model_p": 0.06869335111699085,
+  "basis": "combo",
+  "combo": 0.9576043068640646,
+  "tier": 3,
+  "amo_score": 50,
+  "token": "WSVRO45g35!급강",
+  "provisional": false,
+  "actual": null,
+  "v2": {
+   "model_sha": "977cc6c6b3477525",
+   "issued_kst": "2026-12-25 17:35",
+   "model_p": 0.1825531709100443,
+   "combo": 0.9724091520861373,
    "tier": 3
   }
  }
