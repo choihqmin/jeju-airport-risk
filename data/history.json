@@ -1203,7 +1203,16 @@
   "amo_score": 40,
   "token": "WS35g25!급강",
   "provisional": false,
-  "actual": null,
+  "actual": {
+   "cancel": 4,
+   "precancel": 1,
+   "flights": 215,
+   "ppf": 178.7,
+   "stranded": 715,
+   "stranded_incl_precancel": 894,
+   "crisis": 0,
+   "snapshot": "202612291710"
+  },
   "v2": {
    "model_sha": "977cc6c6b3477525",
    "issued_kst": "2026-12-27 17:35",
@@ -1228,6 +1237,25 @@
    "issued_kst": "2026-12-28 17:35",
    "model_p": 0.0002777379419451378,
    "combo": 0.4427994616419919,
+   "tier": 1
+  }
+ },
+ {
+  "target": "2026-12-30",
+  "issued_kst": "2026-12-29 17:35",
+  "model_p": 0.0011916433661471669,
+  "basis": "combo",
+  "combo": 0.5077388963660835,
+  "tier": 1,
+  "amo_score": 0,
+  "token": ".",
+  "provisional": false,
+  "actual": null,
+  "v2": {
+   "model_sha": "977cc6c6b3477525",
+   "issued_kst": "2026-12-29 17:35",
+   "model_p": 0.0014044637934850343,
+   "combo": 0.49327052489905787,
    "tier": 1
   }
  }
