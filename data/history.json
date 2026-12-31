@@ -1259,7 +1259,16 @@
   "amo_score": 0,
   "token": ".",
   "provisional": false,
-  "actual": null,
+  "actual": {
+   "cancel": 0,
+   "precancel": 3,
+   "flights": 214,
+   "ppf": 178.7,
+   "stranded": 0,
+   "stranded_incl_precancel": 536,
+   "crisis": 0,
+   "snapshot": "202612311710"
+  },
   "v2": {
    "model_sha": "977cc6c6b3477525",
    "issued_kst": "2026-12-29 17:35",
@@ -1284,6 +1293,25 @@
    "issued_kst": "2026-12-30 17:35",
    "model_p": 0.03390359872382952,
    "combo": 0.9609690444145357,
+   "tier": 3
+  }
+ },
+ {
+  "target": "2027-01-01",
+  "issued_kst": "2026-12-31 17:35",
+  "model_p": 0.36102188702960497,
+  "basis": "combo",
+  "combo": 0.9885598923283984,
+  "tier": 3,
+  "amo_score": 60,
+  "token": "WSNVRO45g35",
+  "provisional": false,
+  "actual": null,
+  "v2": {
+   "model_sha": "977cc6c6b3477525",
+   "issued_kst": "2026-12-31 17:35",
+   "model_p": 0.4864856200595509,
+   "combo": 0.9912516823687751,
    "tier": 3
   }
  }
